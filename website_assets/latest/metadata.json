@@ -1,10 +1,16 @@
 {
-  "date": "2026-12-01",
-  "theme": "Climate & Environment",
-  "quote": "Every drop of water is a drop of life.",
-  "explanation": "There is no high civilisation without a clean river  guard your water as you guard your own blood.",
-  "caption": "Every drop of water is a drop of life.\n\nThere is no high civilisation without a clean river  guard your water as you guard your own blood.",
-  "hashtags": "#Cogentic #JalteDiyeFoundation",
+  "date": "2026-12-03",
+  "theme": "Quality Education",
+  "quote": "Quality education is the brightest spark that turns a child's humble dream into reality.",
+  "explanation": "Every child deserves the tools to build a brighter tomorrow. We strive to make that vision a reality.",
+  "caption": "Quality education is the brightest spark that turns a child's humble dream into reality.\n\nEvery child deserves the tools to build a brighter tomorrow. We strive to make that vision a reality.\n\n#QualityEducation #JalteDiyeFoundation #EducationForAll #EmpowerMinds #BrightFuture",
+  "hashtags": [
+    "#QualityEducation",
+    "#JalteDiyeFoundation",
+    "#EducationForAll",
+    "#EmpowerMinds",
+    "#BrightFuture"
+  ],
   "image": "latest/poster.jpg",
   "source": "Cogentic AI"
 }
