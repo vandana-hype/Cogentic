@@ -1,10 +1,16 @@
 {
-  "date": "2026-12-29",
-  "theme": "Quality Education",
-  "quote": "Every drop of water is a drop of life.",
-  "explanation": "There is no high civilisation without a clean river  guard your water as you guard your own blood.",
-  "caption": "Every drop of water is a drop of life.\n\nThere is no high civilisation without a clean river  guard your water as you guard your own blood.",
-  "hashtags": "#Cogentic #JalteDiyeFoundation",
+  "date": "2026-12-30",
+  "theme": "Foundation Events",
+  "quote": "Every gathering of kind hearts sparks a brighter tomorrow for those waiting in the dark.",
+  "explanation": "Our events bring communities together to share hope and create lasting change. Join us to transform lives.",
+  "caption": "Every gathering of kind hearts sparks a brighter tomorrow for those waiting in the dark.\n\nOur events bring communities together to share hope and create lasting change. Join us to transform lives.\n\n#JalteDiyeFoundation #CommunityEvent #HopeInAction #SpreadTheLight #MakeADifference",
+  "hashtags": [
+    "#JalteDiyeFoundation",
+    "#CommunityEvent",
+    "#HopeInAction",
+    "#SpreadTheLight",
+    "#MakeADifference"
+  ],
   "image": "latest/poster.jpg",
   "source": "Cogentic AI"
 }
